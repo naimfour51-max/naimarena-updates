@@ -1,0 +1,5 @@
+{
+  "version": "1.6.6",
+  "apkUrl": "https://github.com/naimfour51-max/naimarena-updates/releases/latest/download/NaimArenaBD.apk",
+  "notes": "NaimArenaBD 1.6.6 — MPEG-TS (.ts) stream support, in-app update check, own live score API (all cricket, football and Bangladesh leagues), RNaimArenaBD branding and bug fixes."
+}
